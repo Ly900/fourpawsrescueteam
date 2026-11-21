@@ -802,7 +802,8 @@ input[type='search']:focus {
 }
 
 /* Base button */
-.elementor-element .paws-btn a {
+.elementor-element .paws-btn a,
+.elementor-element .paws-btn a:hover {
 	text-decoration: none !important;
 	color: #3b5991 !important;
 	line-height: 1.5rem !important;
